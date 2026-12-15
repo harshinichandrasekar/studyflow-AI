@@ -1,0 +1,13 @@
+{
+  "name": "studyflow-ai",
+  "version": "1.0.0",
+  "description": "StudyFlow AI: smart student productivity platform. Plan Smarter. Study Better. Achieve More.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/planner.test.js"
+  },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED"
+}
